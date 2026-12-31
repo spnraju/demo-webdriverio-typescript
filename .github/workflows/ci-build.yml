@@ -11,7 +11,7 @@ on:
 jobs:
   webdriverio:
     name: ${{ matrix.browser }}
-    runs-on: macos-latest
+    runs-on: windows-latest
     strategy:
       fail-fast: true
       matrix:
@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@master
       - uses: actions/setup-node@master
         with:
-          node-version: 20
+          node-version: 24
       - run: yarn install
       - uses: browser-actions/setup-firefox@latest
         if: matrix.browser == 'firefox'
