@@ -11,7 +11,7 @@ on:
 jobs:
   webdriverio:
     name: ${{ matrix.browser }}
-    runs-on: macos-latest
+    runs-on: windows-latest
     strategy:
       fail-fast: true
       matrix:
